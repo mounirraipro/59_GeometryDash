@@ -1,0 +1,314 @@
+{
+  "name": "Geometry Dash",
+  "domain": "geometrydash.one",
+  "slug": "geometrydash",
+  "genre": "Platformer",
+  "iframeUrl": "/game/index.html",
+
+  "seo": {
+    "title": "Geometry Dash – Free Platformer Game Online | Play Now",
+    "description": "Play Geometry Dash free online — a rhythm-based platformer where precision timing matters. Jump across geometric obstacles without a download or account needed.",
+    "keywords": ["Geometry Dash", "Geometry Dash online", "free platformer game browser", "online platform game no download", "rhythm platformer free", "geometry dash unblocked", "play platformer free"]
+  },
+
+  "homepage": {
+    "heroHeadline": "Geometry Dash — Free Platformer in Your Browser",
+    "heroSubtitle": "Jump to the beat, dodge geometric obstacles, and conquer increasingly intense levels. Free, instant, no download.",
+    "lede": "Geometry Dash is a rhythm-based platformer played directly in your browser. Tap or click to jump your cube across a relentless obstacle course — timing is everything, and every level demands precision.",
+    "stats": [
+      { "value": "15+",  "label": "Unique Levels" },
+      { "value": "5",    "label": "Difficulty Tiers" },
+      { "value": "0",    "label": "Downloads Needed" },
+      { "value": "100%", "label": "Free Forever" }
+    ],
+    "about": {
+      "kicker": "What is Geometry Dash?",
+      "headline": "Rhythm-based precision platforming at its most satisfying.",
+      "paragraph1": "Geometry Dash is a rhythm-based platformer where a geometric cube automatically moves forward and you control only the jump. Tap or click to leap over spikes, avoid walls, and land on platforms — each obstacle timed to a driving electronic soundtrack.",
+      "paragraph2": "The game is unforgiving by design: hitting any obstacle sends you back to the start. But the short level lengths, muscle-memory mechanics, and rhythmic cues make each attempt faster than the last."
+    },
+    "howToPlay": {
+      "headline": "One button. Total commitment.",
+      "subheading": "Geometry Dash strips platforming to its purest element: perfect timing."
+    },
+    "steps": [
+      { "icon": "folder",       "title": "Open the Game",          "desc": "Navigate to the Play page — Geometry Dash loads instantly in any browser. No installation, no account, no waiting." },
+      { "icon": "eye",          "title": "Know the Objective",     "desc": "Your cube moves forward automatically. Your job is to jump at the right moment to clear each obstacle. The level ends when you reach the finish line." },
+      { "icon": "refresh",      "title": "Tap to Jump",            "desc": "Click, tap, or press spacebar to jump. Hold the input for a higher arc. Release early for a shorter hop — control your jump height precisely." },
+      { "icon": "puzzle",       "title": "Learn the Layout",       "desc": "Each attempt familiarises you with the obstacle sequence. Geometry Dash is a memory game as much as a reflex game — patterns repeat and can be memorised." },
+      { "icon": "check-circle", "title": "Complete the Level",     "desc": "Reach the end of the level without hitting a single obstacle to register a completion. Practice mode lets you set checkpoints to drill sections individually." }
+    ],
+    "categories": [
+      { "name": "Easy",    "icon": "star",   "color": "#10b981", "bg": "#d1fae5", "img": "/level-thumbs/category-1.webp" },
+      { "name": "Normal",  "icon": "target", "color": "#3b82f6", "bg": "#dbeafe", "img": "/level-thumbs/category-2.webp" },
+      { "name": "Hard",    "icon": "zap",    "color": "#f59e0b", "bg": "#fef3c7", "img": "/level-thumbs/category-3.webp" },
+      { "name": "Insane",  "icon": "trophy", "color": "#8b5cf6", "bg": "#ede9fe", "img": "/level-thumbs/category-4.webp" },
+      { "name": "Demon",   "icon": "crown",  "color": "#ef4444", "bg": "#fee2e2", "img": "/level-thumbs/category-5.webp" }
+    ],
+    "features": [
+      { "icon": "bolt",   "title": "Instant Play",             "desc": "Geometry Dash loads in seconds in any modern browser. No download, no account — tap Play and your cube is moving immediately." },
+      { "icon": "target", "title": "Precision Skill Progression","desc": "Every level demands exact timing and builds genuine muscle memory. Progress feels earned because it is — each completion requires real skill." },
+      { "icon": "device", "title": "Any Device",               "desc": "Tap on touchscreen, click on desktop, or press spacebar. Geometry Dash works on all devices with a modern browser, no app required." },
+      { "icon": "image",  "title": "Geometric Visual Style",   "desc": "Clean, geometric visuals with vibrant colour schemes that shift between levels. The minimalist design keeps focus entirely on obstacle timing." },
+      { "icon": "shield", "title": "Safe for All Ages",        "desc": "No in-app purchases, no chat features, no advertising targeting children. Geometry Dash is safe and appropriate for all ages." },
+      { "icon": "music",  "title": "Rhythm-Driven Soundtrack", "desc": "Every level is set to a driving electronic track, and obstacle patterns sync with the beat. Learning the music is part of learning the level." }
+    ],
+    "faq": [
+      { "q": "What is Geometry Dash?",             "a": "Geometry Dash is a rhythm-based platformer where you control a geometric cube that moves automatically. Tap or click to jump over obstacles in time with the music. Hitting anything sends you back to the start of the level." },
+      { "q": "Is Geometry Dash free?",             "a": "Yes — Geometry Dash is completely free to play in your browser. No paywalls, no premium tiers, no in-app purchases." },
+      { "q": "Does Geometry Dash work on mobile?", "a": "Yes. The browser version of Geometry Dash is fully touch-compatible. Tap the screen to jump — no app download is required." },
+      { "q": "How many levels are there?",         "a": "The browser version features multiple official levels spanning five difficulty tiers, from Easy to Demon. New levels are added regularly." },
+      { "q": "Is Geometry Dash safe for kids?",    "a": "Yes. Geometry Dash contains no violent content, no social features, and no in-app purchases. It is appropriate for players of all ages." },
+      { "q": "Do I need an account?",              "a": "No account is required. Open the Play page and start your first attempt immediately." }
+    ],
+    "cta": {
+      "headline": "Can you reach the finish line?",
+      "subtext": "No download, no signup. Open Geometry Dash in your browser and start your first run right now."
+    }
+  },
+
+  "playPage": {
+    "howItWorksSubtitle": "Three steps to your first Geometry Dash run",
+    "steps": [
+      { "title": "Open the Game",       "desc": "Visit the Play page. Geometry Dash loads in seconds in your browser — no download, no account." },
+      { "title": "Tap or Click to Jump","desc": "Your cube moves forward automatically. Click, tap, or press spacebar to jump over obstacles. Hold for a higher arc, tap quickly for a short hop." },
+      { "title": "Reach the Finish",   "desc": "Navigate the full obstacle course without touching a single hazard to complete the level. Each failed attempt teaches you more of the layout." }
+    ]
+  },
+
+  "faqPage": {
+    "items": [
+      { "q": "Is Geometry Dash really free?",        "a": "Yes. Geometry Dash is free to play in the browser with no subscriptions, no in-app purchases, and no paywalls." },
+      { "q": "What devices can I play on?",          "a": "Geometry Dash works on any modern browser — desktop, laptop, tablet, or smartphone. No download or app is required." },
+      { "q": "How does the game work?",              "a": "Your cube moves forward automatically. Press, click, or tap to jump. Clearing every obstacle from start to finish without a single hit completes the level. Failing at any point restarts the level from the beginning." },
+      { "q": "How many levels are there?",           "a": "The browser version includes multiple official levels spanning five difficulty tiers — from Easy to Demon. Each tier contains levels with progressively tighter obstacle sequences and faster speeds." },
+      { "q": "Can I play offline?",                  "a": "Geometry Dash requires an internet connection to load. Once loaded, it runs smoothly even on slower connections." },
+      { "q": "Is my progress saved?",               "a": "Level completion history is stored locally in your browser. Playing on the same device preserves your progress automatically." },
+      { "q": "Is Geometry Dash safe for children?",  "a": "Yes. Geometry Dash has no violent imagery, no social features, no in-app purchases, and no ads targeting children. It is safe for all ages." },
+      { "q": "Do I need to create an account?",      "a": "No account is ever required. Navigate to the Play page and begin your first run immediately." }
+    ]
+  },
+
+  "howToPlayPage": {
+    "intro": "Geometry Dash is a rhythm-based platformer with a single core mechanic: press, click, or tap to make your cube jump over obstacles. The cube moves forward automatically — your only input is the timing of your jumps. Touching any obstacle restarts the level from the beginning.",
+    "steps": [
+      { "title": "Tap to Jump, Hold for Higher", "desc": "A single tap or click makes your cube jump. Holding the input extends the jump arc. Releasing early cuts it short. Mastering variable jump height is the foundation of everything else in the game." },
+      { "title": "Use the Music as a Guide",     "desc": "Obstacle patterns in Geometry Dash are synchronised with the soundtrack. Listening to the beat reveals the jump rhythm. Many sequences are easier to complete by feel than by sight alone." },
+      { "title": "Use Practice Mode",            "desc": "Practice mode lets you set checkpoints at any point in a level. Use it to isolate and drill difficult sections rather than grinding from the start every time. Once each section is reliable, chain them in a full run." }
+    ],
+    "mechanic": {
+      "title": "Automatic Movement + Precision Jumping",
+      "desc": "Unlike traditional platformers where you control both movement and jumping, Geometry Dash removes lateral control entirely. The cube moves forward at a fixed speed; your job is only to time jumps correctly. This simplification forces absolute precision — there is no repositioning, only commitment to each jump decision."
+    },
+    "difficultyProgression": "Easy levels feature slow movement speeds, widely spaced obstacles, and forgiving landing zones. Normal levels tighten spacing and introduce wall jumps. Hard levels add multiple consecutive jumps with minimal room for error. Insane and Demon levels feature high-speed segments, complex multi-obstacle sequences, and precise timing windows that require extensive practice to memorise.",
+    "tips": [
+      { "title": "Learn the Level, Not Just the Controls", "desc": "Geometry Dash is as much a memory game as a reflex game. Every obstacle in every level occupies a fixed position. After ten attempts at the same level, you begin to anticipate jumps before you see the obstacle. After thirty, muscle memory handles most of the sequence automatically." },
+      { "title": "Listen to the Beat",                     "desc": "Obstacle patterns sync with the music. If you are struggling with a specific section, focus solely on the soundtrack rhythm. Many jump sequences align precisely with beat drops and transitions that are easier to hear than see." },
+      { "title": "Master the Jump Arc",                    "desc": "The single most important skill is jump arc control. Experiment with holding versus tapping quickly on a flat section to understand exactly how much height and distance each input produces. This knowledge transfers directly to clearing obstacles of different heights." },
+      { "title": "Use Practice Mode Properly",             "desc": "Set a practice checkpoint just before each section that causes you to fail. Drill that section in isolation until you can clear it three times consecutively. Then move the checkpoint forward. This progressive approach is far more efficient than full-level grinding." },
+      { "title": "Stay Calm During Long Runs",             "desc": "As you progress deeper into a level on a promising run, anxiety tends to increase. The instinct to rush or over-correct causes more late-game failures than poor technique. Focus on the next obstacle rather than the finish line, and trust the muscle memory you have built." }
+    ]
+  },
+
+  "blog": {
+    "headline": "Guides &amp; Strategy",
+    "subheading": "Level walkthroughs, timing tips, and everything you need to complete Geometry Dash levels.",
+    "introParagraph": "Whether you are on your first attempt or stuck on a Demon-difficulty level, these guides cover every aspect of Geometry Dash — from understanding the jump mechanic to advanced practice mode techniques.",
+    "posts": [
+      {
+        "slug": "getting-started",
+        "title": "Getting Started with Geometry Dash: A Complete Beginner's Guide",
+        "excerpt": "New to Geometry Dash? This guide explains the core mechanic, how to access the game, and what to expect in your first few attempts.",
+        "category": "Guide",
+        "readTime": "5 min read",
+        "date": "2026-01-01",
+        "icon": "🗺️",
+        "sections": [
+          {
+            "heading": "What Is Geometry Dash?",
+            "paragraphs": [
+              "Geometry Dash is a rhythm-based platformer game played directly in a web browser. A geometric cube moves forward automatically at a constant speed. Your only control is the jump: press, click, or tap to make the cube leap over obstacles. Touching any spike, wall, or hazard sends you back to the start of the level.",
+              "The game comes from developer RobTop Games and has a massive global community. The browser version gives you immediate access to the official levels — no download, account, or payment required."
+            ]
+          },
+          {
+            "heading": "How to Open the Game",
+            "paragraphs": [
+              "Navigate to the Play page on this site. Geometry Dash loads in any modern browser within seconds — desktop, tablet, or smartphone all work without installation.",
+              "The interface is minimal: a level select screen shows the available levels and their difficulty ratings. Select any level and your cube begins moving immediately."
+            ]
+          },
+          {
+            "heading": "Your First Five Minutes",
+            "paragraphs": [
+              "Your first few attempts will likely end within seconds. This is normal and expected — Geometry Dash has a steep initial learning curve because the obstacle timings are entirely unfamiliar.",
+              "Stick with it. After five to ten attempts on the same level, you will start to recognise the obstacle sequence and anticipate jumps before you see them. The transition from reactive to anticipatory play is the key moment in learning Geometry Dash."
+            ]
+          },
+          {
+            "heading": "Ready to Play?",
+            "paragraphs": [
+              "Head to the Play page, select the first level, and start running. Every attempt teaches you the layout. Failure is progress — each crash is one more obstacle memorised."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "tips-and-tricks",
+        "title": "Top Tips & Tricks for Geometry Dash",
+        "excerpt": "These Geometry Dash strategies dramatically reduce the number of attempts needed to complete each level. Apply them from your first session.",
+        "category": "Strategy",
+        "readTime": "7 min read",
+        "date": "2026-01-05",
+        "icon": "💡",
+        "sections": [
+          {
+            "heading": "Master the Fundamentals First",
+            "paragraphs": [
+              "The most common beginner mistake in Geometry Dash is treating it as a pure reaction game. It is not — it is a memorisation game with a reaction component. The jump timings are fixed. Learn them through repetition and you will clear sections automatically, without conscious effort.",
+              "Focus entirely on the first ten seconds of a level when starting out. Do not worry about how far into the level you are getting. Nail the opening sequence first — that foundation makes everything beyond it achievable."
+            ]
+          },
+          {
+            "heading": "Think Before You Act",
+            "paragraphs": [
+              "Geometry Dash does not offer time to pause and think mid-run. But between attempts, take five seconds to identify what went wrong. Finding the exact obstacle that caught you — a triple spike, a wall jump, a gravity reversal — lets you address that specific challenge before your next attempt.",
+              "Mental rehearsal between runs is a documented performance technique used in sports and music. Visualising the correct jump timing before the next attempt primes your motor system to execute it more accurately."
+            ]
+          },
+          {
+            "heading": "Recognise Patterns Early",
+            "paragraphs": [
+              "Geometry Dash levels are built from recurring obstacle patterns. Triple spikes, gravity portals, dual-mode sections — these elements repeat across levels and across the game as a whole.",
+              "Once you encounter a pattern in one level and learn its jump timing, you will recognise it in a different level and know exactly how to clear it. Pattern recognition is a transferable skill across the entire game."
+            ]
+          },
+          {
+            "heading": "Advanced Techniques",
+            "paragraphs": [
+              "The highest-level Geometry Dash skill is rhythm synchronisation. Expert players do not watch the obstacles — they listen to the soundtrack and let the beat cue each jump. This allows them to process the level at a higher level of abstraction and handle fast sections that are impossible to process visually in real time.",
+              "For Demon-difficulty levels, practice mode combined with audio cues is the standard approach. Isolate each section, find the beat that aligns with the required jump, and commit the audio cue to memory before attempting the full level."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "game-benefits",
+        "title": "The Cognitive Benefits of Playing Geometry Dash",
+        "excerpt": "Rhythm platformers do more than test reflexes. Here is what research says about precision timing games and the brain.",
+        "category": "Science",
+        "readTime": "6 min read",
+        "date": "2026-01-10",
+        "icon": "🧠",
+        "sections": [
+          {
+            "heading": "Games and the Brain",
+            "paragraphs": [
+              "Rhythm-based games like Geometry Dash engage the cerebellum, motor cortex, and auditory processing centres simultaneously. Research on rhythm-action games indicates improvements in audio-visual integration — the ability to coordinate sensory input with precise motor output — after regular play.",
+              "Geometry Dash specifically trains a narrow but transferable skill set: precise timing, rapid error correction, and sustained attention under pressure. These are the same cognitive demands as musical instrument practice."
+            ]
+          },
+          {
+            "heading": "Problem-Solving",
+            "paragraphs": [
+              "Every Geometry Dash level is a physical problem to be solved through trial, analysis, and systematic practice. The process of failing, identifying the failure point, and designing a correction strategy is a direct application of iterative problem-solving methodology.",
+              "Players who approach Geometry Dash analytically — breaking levels into sections, identifying specific failure points, drilling targeted corrections — improve significantly faster than players who rely on repeated random attempts."
+            ]
+          },
+          {
+            "heading": "Stress Relief",
+            "paragraphs": [
+              "High-difficulty precision games create a specific kind of flow state characterised by extreme focus and temporal compression. Players often describe losing track of time during long Geometry Dash sessions.",
+              "The combination of clear failure signals, immediate retry options, and incremental progress creates a satisfying feedback loop that maintains engagement without frustration escalating to the point of disengagement. The immediate restart mechanic is specifically well-designed for this purpose."
+            ]
+          },
+          {
+            "heading": "Safe Screen Time",
+            "paragraphs": [
+              "Geometry Dash is an active screen time activity — it requires constant attention, rapid decision-making, and precise motor control. This is fundamentally different from passive video consumption.",
+              "For children and teenagers especially, rhythm-based games build timing, hand-eye coordination, and the mental resilience that comes from persisting through repeated failure. The achievement of clearing a difficult level after extensive practice is a genuine confidence-building experience."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "how-to-improve",
+        "title": "How to Get Better at Geometry Dash",
+        "excerpt": "Improving at Geometry Dash is a process, not a talent. These strategies accelerate your progress and help you break through plateaus.",
+        "category": "Strategy",
+        "readTime": "8 min read",
+        "date": "2026-01-15",
+        "icon": "📈",
+        "sections": [
+          {
+            "heading": "Focus on Consistency, Not Completion",
+            "paragraphs": [
+              "Before attempting to complete a full level, focus on building consistent technique through practice mode. A player who clears 80% of a level reliably on every attempt will complete it before a player who occasionally reaches 95% but crashes unpredictably at different points.",
+              "Consistency in Geometry Dash comes from internalised muscle memory, not active decision-making. Every time you drill a section correctly in practice mode, you are building the neural pathway for that jump sequence."
+            ]
+          },
+          {
+            "heading": "Analyse Your Mistakes",
+            "paragraphs": [
+              "After each failed attempt, identify the single obstacle that stopped you. Do not think broadly about 'that section was hard' — find the exact spike, wall, or transition that caught you.",
+              "Players who track their specific failure points and target them deliberately in practice mode improve at least twice as fast as players who simply repeat full runs without focused correction."
+            ]
+          },
+          {
+            "heading": "Build a Strategy for Each Level",
+            "paragraphs": [
+              "Different level sections require different approaches. High-speed sections are best handled with audio cues and muscle memory. Complex jump sequences near the start of a level are best handled visually and analytically.",
+              "Before starting a serious practice run on a new level, study the obstacle layout carefully. Knowing what is coming allows you to practice it mentally before encountering it in-game."
+            ]
+          },
+          {
+            "heading": "Practice Regularly",
+            "paragraphs": [
+              "Motor skill learning research consistently shows that distributed practice — multiple short sessions over several days — produces more durable improvements than the same total practice time concentrated in a single session.",
+              "For Geometry Dash, twenty minutes of focused practice per day produces faster and more lasting improvement than two hours once a week. Short sessions also reduce the mental fatigue that leads to sloppy technique in later practice runs."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "parents-guide",
+        "title": "Geometry Dash for Kids: A Parent's Complete Guide",
+        "excerpt": "A guide for parents on Geometry Dash — what the game involves, the skills it develops, and how to ensure safe, productive screen time.",
+        "category": "Family",
+        "readTime": "6 min read",
+        "date": "2026-01-20",
+        "icon": "👨‍👩‍👧",
+        "sections": [
+          {
+            "heading": "Is Geometry Dash Safe for Children?",
+            "paragraphs": [
+              "The browser version of Geometry Dash is fully safe for players of all ages. There are no in-app purchases, no social chat features, no advertising targeting children, and no links to external content.",
+              "Children access the game anonymously — no account creation, no email address, and no personal data collection. The game environment is entirely self-contained within the browser."
+            ]
+          },
+          {
+            "heading": "What Will My Child Learn?",
+            "paragraphs": [
+              "Geometry Dash builds several skills with real-world value: precise timing and rhythm, hand-eye coordination, the resilience to persist through repeated failure, and the analytical thinking required to break a difficult task into manageable sections.",
+              "The growth mindset developed through Geometry Dash — viewing failure as information rather than outcome — is one of the most transferable skills children can develop, applicable to academic challenges, sports, and creative learning."
+            ]
+          },
+          {
+            "heading": "Tips for Healthy Screen Time",
+            "paragraphs": [
+              "Set a session limit before your child begins — 20 to 30 minutes is appropriate for most ages. Geometry Dash levels are short, making natural stopping points easy to enforce mid-session.",
+              "Be aware that Geometry Dash can be genuinely frustrating, especially early in learning a new level. Normalising failure as part of the process, and celebrating progress rather than only completions, significantly improves your child's experience."
+            ]
+          },
+          {
+            "heading": "COPPA Compliance",
+            "paragraphs": [
+              "The browser version of Geometry Dash is operated without collecting personal information from any user, including children under 13. No account registration is required, and no user data is stored beyond local browser session information.",
+              "There are no advertisements, no social features, no external links, and no in-app purchase mechanisms. The game is designed to comply with COPPA requirements and is safe for unsupervised use by children."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
