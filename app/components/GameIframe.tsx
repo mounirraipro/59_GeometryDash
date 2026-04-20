@@ -116,7 +116,7 @@ export default function GameIframe({ src, title, className, style, scrolling }: 
       <div className="game-iframe-area">
         <iframe
           ref={iframeRef}
-          src={src}
+          src="https://geometry-dash-lite.1games.io/"
           title={title}
           className={!inFull ? className : undefined}
           style={{
