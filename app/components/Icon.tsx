@@ -1,12 +1,13 @@
 import React from 'react';
 
-type IconName =
+export type IconName =
     | 'check' | 'play' | 'arrow-right' | 'star'
     | 'paw' | 'leaf' | 'building' | 'palette' | 'utensils'
     | 'merge' | 'target' | 'device' | 'bolt' | 'image' | 'music'
     | 'folder' | 'eye' | 'refresh' | 'puzzle' | 'check-circle'
     | 'book' | 'cards' | 'gamepad' | 'video'
-    | 'sparkles' | 'shield' | 'grid' | 'trophy';
+    | 'sparkles' | 'shield' | 'grid' | 'trophy'
+    | 'zap' | 'crown';
 
 interface IconProps {
     name: IconName;
@@ -44,6 +45,8 @@ const PATHS: Record<IconName, React.ReactNode> = {
     shield: <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />,
     grid: <><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /></>,
     trophy: <><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" /><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" /><path d="M4 22h16" /><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" /><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" /><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /></>,
+    zap: <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />,
+    crown: <><path d="m2 4 3 12h14l3-12-6 5-4-5-4 5-6-5z" /><path d="M5 20h14" /></>,
 };
 
 export default function Icon({ name, size = 20, className, strokeWidth = 2 }: IconProps) {

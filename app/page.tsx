@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import AdSlot from './components/AdSlot';
 import MobileGamePreview from './components/MobileGamePreview';
-import Icon from './components/Icon';
+import Icon, { type IconName } from './components/Icon';
 import gameContent from './lib/gameContent';
 
 const { seo, homepage } = gameContent;
@@ -151,7 +151,7 @@ export default function Home() {
               <div key={step.title} className="lp-how-card">
                 <span className="lp-how-num">{String(i + 1).padStart(2, '0')}</span>
                 <div className="lp-how-icon">
-                  <Icon name={step.icon} size={22} />
+                  <Icon name={step.icon as IconName} size={22} />
                 </div>
                 <h3>{step.title}</h3>
                 <p>{step.desc}</p>
@@ -177,7 +177,7 @@ export default function Home() {
                   {cat.img && <img src={cat.img} alt={`${gameContent.name} ${cat.name}`} width={300} height={220} />}
                   <div className="lp-cat-gradient" style={{ background: `linear-gradient(180deg, transparent 40%, ${cat.color}ee 100%)` }} />
                   <div className="lp-cat-icon-chip" style={{ background: cat.bg, color: cat.color }}>
-                    <Icon name={cat.icon} size={18} />
+                    <Icon name={cat.icon as IconName} size={18} />
                   </div>
                 </div>
                 <div className="lp-cat-info">
@@ -204,7 +204,7 @@ export default function Home() {
             {homepage.features.map((f, i) => (
               <div key={f.title} className={`lp-feature ${i % 2 === 0 ? 'lp-feature-a' : 'lp-feature-b'}`}>
                 <div className="lp-feature-icon">
-                  <Icon name={f.icon} size={22} />
+                  <Icon name={f.icon as IconName} size={22} />
                 </div>
                 <h3>{f.title}</h3>
                 <p>{f.desc}</p>
